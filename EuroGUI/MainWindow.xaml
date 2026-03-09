@@ -1,0 +1,29 @@
+﻿<Window x:Class="EuroGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EuroGUI"
+        mc:Ignorable="d"
+        Title="EuroGUI" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="480*"/>
+            <ColumnDefinition Width="99*"/>
+            <ColumnDefinition Width="221*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="eredmenyTabla" SelectionMode="Single" SelectedIndex="0"/>
+        <StackPanel Grid.Column="1">
+            <Button x:Name="Feladat4Button" Content="4. Feladat" Height="40" Click="Feladat4Button_Click"/>
+            <Button x:Name="Feladat5Button" Content="5. Feladat" Height="40" Click="Feladat5Button_Click"/>
+            <Button x:Name="Feladat6Button" Content="6. Feladat" Height="40" Click="Feladat6Button_Click"/>
+            <Button x:Name="Feladat7Button" Content="7. Feladat" Height="40" Click="Feladat7Button_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+            <Label x:Name="feladat4Label" Content="Szervező ország" Height="40"/>
+            <Label x:Name="feladat5Label" Content="Label" Height="42"/>
+            <TextBox x:Name="feldat7TextBox" TextWrapping="Wrap" Text="Ország" Width="220"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
